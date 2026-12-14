@@ -4,11 +4,11 @@ Entry for the make.fun Growth bounty **The Funniest One-Line Excuse for Being La
 one believable line you would actually text your boss, where a plumber's
 "quick look" turns into a lost-ring rescue down the narrator's drain.
 
-![make.fun bounty](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9.svg)
-![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/bountyprojext/being-late-one-line/rank.svg)
-![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/bountyprojext/being-late-one-line/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
+[![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/bountyprojext/being-late-one-line/rank.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
+[![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/bountyprojext/being-late-one-line/reward.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
 
-Bounty: https://make.fun/bounties/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9
+Bounty: https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9
 
 ## Run
 
